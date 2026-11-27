@@ -1,0 +1,47 @@
+name: Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Save photos next to each page
+        run: |
+          python3 - <<'PY'
+          import pathlib, re, urllib.request
+          for page in pathlib.Path(".").glob("*/index.html"):
+              html = page.read_text(encoding="utf-8")
+              img = page.parent / "img"
+              def local(m):
+                  url = m.group(0).replace("&amp;", "&")
+                  name = re.sub(r"[^a-zA-Z0-9]+", "-", url.split("/")[-1])[:120] + ".jpg"
+                  img.mkdir(exist_ok=True)
+                  dest = img / name
+                  if not dest.exists():
+                      with urllib.request.urlopen(url + "&fm=jpg", timeout=60) as r:
+                          dest.write_bytes(r.read())
+                  return "img/" + name
+              html = re.sub(r"https://images\.unsplash\.com/photo-[^\"\s,]+", local, html)
+              html = html.replace('<link rel="preconnect" href="https://images.unsplash.com">', "")
+              page.write_text(html, encoding="utf-8")
+          PY
+          rm -rf .github
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4
