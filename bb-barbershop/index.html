@@ -70,6 +70,8 @@ p{text-wrap:pretty}
 .bar a{display:flex;align-items:center;justify-content:center;gap:.5rem;min-height:3rem;border-radius:var(--radius);font:var(--w-strong) .98rem/1 var(--f-body);text-decoration:none}
 .b-call{background:var(--accent);color:var(--accent-ink)}
 .b-wa{background:#25d366;color:#04361a}
+.b-wa.is-tg{background:#229ed9;color:#fff}
+.btn-wa.is-tg:hover{background:#229ed9;border-color:#229ed9;color:#fff}
 .has-bar .foot{padding-bottom:6.5rem}
 @media(min-width:900px){.bar{display:none}.has-bar .foot{padding-bottom:2.5rem}}
 .js [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.8,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
@@ -178,7 +180,7 @@ p{text-wrap:pretty}
 <p class="sp-tag" data-reveal>Стрижка и бритьё в традициях хорошей парикмахерской.</p>
 <div class="calls sp-calls">
 <a class="btn btn-main" href="tel:+77008008811"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Записаться</span></a>
-<a class="btn btn-wa" href="https://wa.me/77008008811"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.47-.72-1.7-.8s-.39-.12-.56.12-.64.8-.79.97-.29.19-.54.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34a.45.45 0 0 0-.02-.43c-.06-.12-.56-1.34-.76-1.84s-.4-.42-.56-.43h-.48a.92.92 0 0 0-.67.31 2.8 2.8 0 0 0-.87 2.08 4.87 4.87 0 0 0 1.02 2.6 11.1 11.1 0 0 0 4.27 3.77c1.59.69 2.21.75 3 .63a2.57 2.57 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .14-1.2c-.06-.1-.23-.16-.48-.28z"/></svg><span>WhatsApp</span></a>
+<a class="btn btn-wa " href="https://wa.me/77008008811"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.47-.72-1.7-.8s-.39-.12-.56.12-.64.8-.79.97-.29.19-.54.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34a.45.45 0 0 0-.02-.43c-.06-.12-.56-1.34-.76-1.84s-.4-.42-.56-.43h-.48a.92.92 0 0 0-.67.31 2.8 2.8 0 0 0-.87 2.08 4.87 4.87 0 0 0 1.02 2.6 11.1 11.1 0 0 0 4.27 3.77c1.59.69 2.21.75 3 .63a2.57 2.57 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .14-1.2c-.06-.1-.23-.16-.48-.28z"/></svg><span>WhatsApp</span></a>
 </div>
 <p class="sp-hours" data-reveal><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm.9 10.6V6.5h-1.8v6.8l5 3 .9-1.5z"/></svg><span>Ежедневно, 10:00–22:00</span></p>
 </div>
@@ -258,7 +260,7 @@ p{text-wrap:pretty}
 </dl>
 <div class="calls ">
 <a class="btn btn-main" href="tel:+77008008811"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Записаться</span></a>
-<a class="btn btn-wa" href="https://wa.me/77008008811"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.47-.72-1.7-.8s-.39-.12-.56.12-.64.8-.79.97-.29.19-.54.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34a.45.45 0 0 0-.02-.43c-.06-.12-.56-1.34-.76-1.84s-.4-.42-.56-.43h-.48a.92.92 0 0 0-.67.31 2.8 2.8 0 0 0-.87 2.08 4.87 4.87 0 0 0 1.02 2.6 11.1 11.1 0 0 0 4.27 3.77c1.59.69 2.21.75 3 .63a2.57 2.57 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .14-1.2c-.06-.1-.23-.16-.48-.28z"/></svg><span>WhatsApp</span></a>
+<a class="btn btn-wa " href="https://wa.me/77008008811"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.47-.72-1.7-.8s-.39-.12-.56.12-.64.8-.79.97-.29.19-.54.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34a.45.45 0 0 0-.02-.43c-.06-.12-.56-1.34-.76-1.84s-.4-.42-.56-.43h-.48a.92.92 0 0 0-.67.31 2.8 2.8 0 0 0-.87 2.08 4.87 4.87 0 0 0 1.02 2.6 11.1 11.1 0 0 0 4.27 3.77c1.59.69 2.21.75 3 .63a2.57 2.57 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .14-1.2c-.06-.1-.23-.16-.48-.28z"/></svg><span>WhatsApp</span></a>
 </div>
 </div>
 <div class="sp-visit-map"><div class="map "><iframe title="Карта: Алматы, мкр. Самал-2, 23" src="https://maps.google.com/maps?q=%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%2C%20%D0%BC%D0%BA%D1%80.%20%D0%A1%D0%B0%D0%BC%D0%B0%D0%BB-2%2C%2023&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div>
@@ -276,7 +278,7 @@ p{text-wrap:pretty}
 
 <nav class="bar" aria-label="Связаться">
 <a class="b-call" href="tel:+77008008811"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Позвонить</span></a>
-<a class="b-wa" href="https://wa.me/77008008811"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.47-.72-1.7-.8s-.39-.12-.56.12-.64.8-.79.97-.29.19-.54.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34a.45.45 0 0 0-.02-.43c-.06-.12-.56-1.34-.76-1.84s-.4-.42-.56-.43h-.48a.92.92 0 0 0-.67.31 2.8 2.8 0 0 0-.87 2.08 4.87 4.87 0 0 0 1.02 2.6 11.1 11.1 0 0 0 4.27 3.77c1.59.69 2.21.75 3 .63a2.57 2.57 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .14-1.2c-.06-.1-.23-.16-.48-.28z"/></svg><span>WhatsApp</span></a>
+<a class="b-wa " href="https://wa.me/77008008811"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.25-.12-1.47-.72-1.7-.8s-.39-.12-.56.12-.64.8-.79.97-.29.19-.54.06a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34a.45.45 0 0 0-.02-.43c-.06-.12-.56-1.34-.76-1.84s-.4-.42-.56-.43h-.48a.92.92 0 0 0-.67.31 2.8 2.8 0 0 0-.87 2.08 4.87 4.87 0 0 0 1.02 2.6 11.1 11.1 0 0 0 4.27 3.77c1.59.69 2.21.75 3 .63a2.57 2.57 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .14-1.2c-.06-.1-.23-.16-.48-.28z"/></svg><span>WhatsApp</span></a>
 </nav>
 
 <script>
