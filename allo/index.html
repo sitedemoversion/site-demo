@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Allo — Алматы</title>
+<meta name="description" content="Allo, Алматы, ул. Вилюйская, 88а/3">
+<style>
+:root{--bg:#f6f7fb;--card:#fff;--text:#14182b;--muted:#5b6179;--a:#4f46e5;--b:#0ea5a4;--line:rgba(20,24,43,.09)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.demo{position:sticky;top:0;z-index:50;background:#14182b;color:#fff;text-align:center;font-size:.9rem;font-weight:600;padding:.55rem 1rem}
+.wrap{width:min(1080px,100% - 2.5rem);margin-inline:auto}
+.hero{position:relative;overflow:hidden;color:#fff;padding:clamp(4rem,12vw,8rem) 0 clamp(4rem,11vw,7rem);background:radial-gradient(600px 380px at 90% 0,rgba(255,255,255,.22),transparent 60%),linear-gradient(135deg,var(--a),var(--b))}
+.blob{position:absolute;border-radius:50%;background:rgba(255,255,255,.1)}
+.blob.one{width:340px;height:340px;right:-90px;bottom:-130px}
+.blob.two{width:180px;height:180px;left:-60px;top:-50px;background:rgba(255,255,255,.08)}
+.hero .wrap{position:relative}
+.eyebrow{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.3);padding:.3rem .9rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1.2rem}
+h1{font-size:clamp(2.2rem,7.5vw,4.3rem);line-height:1.08;letter-spacing:-.02em;max-width:16ch;font-weight:800}
+.lead{margin-top:1.2rem;max-width:34rem;font-size:clamp(1rem,2.6vw,1.2rem);opacity:.92}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:3.1rem;padding:.8rem 1.7rem;border-radius:14px;font-weight:700;font-size:1rem;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.97)}
+.btn-main{background:#fff;color:var(--a);box-shadow:0 12px 30px -12px rgba(0,0,0,.4)}
+.btn-wa{background:#25d366;color:#04361a;box-shadow:0 12px 30px -14px rgba(37,211,102,.9)}
+section{padding:clamp(3rem,8vw,5.5rem) 0}
+h2{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.15;letter-spacing:-.01em;margin-bottom:.4rem}
+h2::after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--a),var(--b));margin-top:.8rem}
+.about{display:grid;gap:2rem;grid-template-columns:1fr;margin-top:1.8rem;align-items:center}
+.about p{color:var(--muted);font-size:1.06rem;max-width:36rem}
+.about p+p{margin-top:1rem}
+.art{aspect-ratio:4/3;border-radius:26px;position:relative;overflow:hidden;background:linear-gradient(135deg,#e0e7ff,#ccfbf1);border:1px solid var(--line)}
+.art::before{content:"";position:absolute;width:55%;aspect-ratio:1;border-radius:34%;left:12%;top:14%;background:linear-gradient(135deg,var(--a),#818cf8);transform:rotate(12deg);box-shadow:0 24px 40px -18px rgba(79,70,229,.6)}
+.art::after{content:"";position:absolute;width:42%;aspect-ratio:1;border-radius:50%;right:10%;bottom:12%;background:linear-gradient(135deg,var(--b),#5eead4);box-shadow:0 24px 40px -18px rgba(14,165,164,.6)}
+.alt{background:#fff}
+.grid{display:grid;gap:1rem;grid-template-columns:1fr;margin-top:2rem}
+.svc{background:var(--bg);border:1px solid var(--line);border-radius:18px;padding:1.3rem 1.4rem;display:flex;align-items:center;gap:1rem;transition:transform .2s,box-shadow .2s}
+.svc:hover{transform:translateY(-3px);box-shadow:0 16px 30px -18px rgba(20,24,43,.35)}
+.svc i{flex:none;width:2.6rem;height:2.6rem;border-radius:12px;background:linear-gradient(135deg,var(--a),var(--b));display:grid;place-items:center;color:#fff;font-style:normal;font-weight:700}
+.svc b{font-weight:600;font-size:1.04rem}
+.info{display:grid;gap:1.2rem;grid-template-columns:1fr;margin-top:2rem}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.4rem 1.5rem}
+.box small{display:block;color:var(--a);text-transform:uppercase;letter-spacing:.14em;font-size:.72rem;font-weight:700;margin-bottom:.45rem}
+.box p{font-size:1.1rem}
+.map{margin-top:1.5rem;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.map iframe{display:block;width:100%;height:clamp(260px,50vw,380px);border:0}
+.cta.dark .btn-main{background:linear-gradient(135deg,var(--a),var(--b));color:#fff}
+footer{padding:2rem 0 5.5rem;text-align:center;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:.6rem;padding:.7rem .9rem calc(.7rem + env(safe-area-inset-bottom));background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-top:1px solid var(--line)}
+.bar .btn{flex:1;min-height:2.9rem;padding:.6rem 1rem}
+.bar .btn-main{background:linear-gradient(135deg,var(--a),var(--b));color:#fff;box-shadow:none}
+@media(min-width:720px){
+.about{grid-template-columns:1.1fr .9fr;gap:3rem}
+.grid{grid-template-columns:repeat(2,1fr)}
+.info{grid-template-columns:repeat(2,1fr)}
+.bar{display:none}
+footer{padding-bottom:2rem}
+}
+@media(min-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div class="demo">Демо-версия для Allo</div>
+
+<header class="hero">
+<div class="blob one" aria-hidden="true"></div>
+<div class="blob two" aria-hidden="true"></div>
+<div class="wrap">
+<span class="eyebrow">Алматы</span>
+<h1>Allo</h1>
+<p class="lead">Рады видеть вас. Всё главное о нас — услуги, часы работы и как нас найти — на одной странице.</p>
+
+<div class="cta">
+<a class="btn btn-main" href="tel:+77002512399">Позвонить</a>
+<a class="btn btn-wa " href="https://wa.me/77002512399">WhatsApp</a>
+</div>
+
+</div>
+</header>
+
+<section id="about">
+<div class="wrap">
+<h2>О нас</h2>
+<div class="about">
+<div>
+<p>Allo — ваш местный выбор в городе Алматы. Мы ценим каждого клиента и стараемся, чтобы вам было удобно и приятно к нам обращаться.</p>
+<p>Ждём вас по адресу: Алматы, ул. Вилюйская, 88а/3.</p>
+</div>
+<div class="art" aria-hidden="true"></div>
+</div>
+</div>
+</section>
+
+<section id="services" class="alt">
+<div class="wrap">
+<h2>Услуги</h2>
+<div class="grid">
+
+<div class="svc"><i>1</i><b>Консультация</b></div>
+
+<div class="svc"><i>2</i><b>Основные услуги</b></div>
+
+<div class="svc"><i>3</i><b>Индивидуальный подход</b></div>
+
+<div class="svc"><i>4</i><b>Запись по телефону</b></div>
+
+</div>
+</div>
+</section>
+
+<section id="contacts">
+<div class="wrap">
+<h2>Контакты</h2>
+<div class="info">
+
+
+<div class="box"><small>Адрес</small><p>Алматы, ул. Вилюйская, 88а/3</p></div>
+
+
+<div class="box"><small>Телефон</small><p><a href="tel:+77002512399">+7 700 251 2399</a></p></div>
+
+</div>
+
+<div class="map">
+<iframe title="Карта: Allo" src="https://maps.google.com/maps?q=%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B%2C%20%D1%83%D0%BB.%20%D0%92%D0%B8%D0%BB%D1%8E%D0%B9%D1%81%D0%BA%D0%B0%D1%8F%2C%2088%D0%B0/3&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+</div>
+
+
+<div class="cta dark">
+<a class="btn btn-main" href="tel:+77002512399">Позвонить</a>
+<a class="btn btn-wa " href="https://wa.me/77002512399">WhatsApp</a>
+</div>
+
+</div>
+</section>
+
+<footer><div class="wrap">Демо-версия для Allo. Это пример сайта, не официальная страница.<br><small>Демонстрационный сайт. Дизайн и тексты предназначены для ознакомления, их использование и копирование без разрешения автора не допускается.</small></div></footer>
+
+
+<div class="bar">
+<a class="btn btn-main" href="tel:+77002512399">Позвонить</a>
+<a class="btn btn-wa " href="https://wa.me/77002512399">WhatsApp</a>
+</div>
+
+</body>
+</html>
