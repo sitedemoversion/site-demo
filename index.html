@@ -1,2 +1,331 @@
-<!DOCTYPE html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Демо-сайты</title></head>
-<body style="font:16px/1.5 system-ui;margin:0;display:grid;place-items:center;min-height:100vh;background:#f4f2ee;color:#222"><p>Здесь размещаются демо-версии сайтов. Ссылку на ваш демо-сайт вам отправили лично.</p></body></html>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Дизайны сайтов для бизнеса</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#0b3d2e;--deep2:#0f4d3a;--lime:#82d966;--bg:#f3f6f3;--card:#fff;--ink:#10201a;--mute:#5b6b64;--line:#dbe4de}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+header{background:var(--deep);color:#fff;padding:clamp(36px,6vw,72px) max(5vw,16px) clamp(28px,4vw,44px)}
+.hwrap,.wrap{max-width:1240px;margin:0 auto}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:#b9d6c9;margin:0 0 14px}
+.kicker b{width:8px;height:8px;border-radius:50%;background:var(--lime)}
+h1{font:700 clamp(32px,6vw,56px)/1.04 "Inter Tight",Inter,sans-serif;margin:0 0 14px;max-width:16ch;text-wrap:balance}
+.lead{font-size:clamp(16px,2.2vw,19px);color:#d3e6dc;max-width:56ch;margin:0}
+.filters{margin-top:28px;display:grid;gap:12px}
+.frow{display:flex;gap:8px;align-items:center;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+.frow::-webkit-scrollbar{display:none}
+.flabel{flex:none;font-size:13px;color:#9cc2b0;width:52px}
+.chip{flex:none;min-height:42px;padding:0 16px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:transparent;color:#fff;font:500 15px Inter,sans-serif;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+.chip:hover{border-color:#fff}
+.chip[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:#0b2a1f}
+.chip:focus-visible,.open:focus-visible,.shot:focus-visible,.btn:focus-visible{outline:3px solid #f5b942;outline-offset:2px}
+main{padding:clamp(24px,4vw,48px) max(5vw,16px) 56px}
+.count{color:var(--mute);font-size:14px;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px -22px rgba(11,61,46,.45)}
+.card[hidden]{display:none}
+.shot{display:block;text-decoration:none;background:#e9efea}
+.bar{display:flex;gap:6px;padding:9px 12px;background:#e4ebe6;border-bottom:1px solid var(--line)}
+.bar i{width:9px;height:9px;border-radius:50%;background:#c3cfc8}.bar i:first-child{background:var(--lime)}
+.frame{display:block;position:relative;aspect-ratio:16/10;overflow:hidden}
+.frame iframe{position:absolute;top:0;left:0;width:1280px;height:800px;border:0;transform-origin:0 0;transform:scale(var(--s,.27));pointer-events:none;background:#fff}
+.frame::after{content:"";position:absolute;inset:0}
+.info{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+.tags{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0;font-size:14px;color:var(--mute)}
+.tag{background:var(--deep);color:#fff;border-radius:999px;padding:3px 10px;font-weight:600;font-size:13px}
+.desc{margin:0;flex:1}
+.open{align-self:flex-start;font-weight:600;color:var(--deep);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.open:hover{text-decoration:underline}
+.empty{display:none;text-align:center;color:var(--mute);padding:40px 0}
+.cta{background:var(--deep2);color:#fff;border-radius:22px;padding:clamp(24px,4vw,40px);margin-top:44px;display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;justify-content:space-between}
+.cta h2{font:700 clamp(24px,3.5vw,34px)/1.1 "Inter Tight",Inter,sans-serif;margin:0 0 6px}
+.cta p{margin:0;color:#cfe3d8;max-width:52ch}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:14px;background:var(--lime);color:#0b2a1f;font-weight:700;text-decoration:none}
+footer{text-align:center;font-size:13px;color:var(--mute);padding:0 16px 32px}
+@media(prefers-reduced-motion:reduce){.card,.chip{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hwrap">
+    <p class="kicker"><b></b>Сайты для бизнеса · Алматы и Астана</p>
+    <h1>Выберите стиль — сделаю такой сайт для вас</h1>
+    <p class="lead">Ниже 37 примеров дизайна для барбершопов, кофеен, автосервисов и салонов. Нажмите на карточку, чтобы открыть сайт целиком.</p>
+    <div class="filters">
+      <div class="frow" role="group" aria-label="Стиль"><span class="flabel">Стиль</span><button type="button" class="chip" data-f="style" data-v="" aria-pressed="true">Все</button><button type="button" class="chip" data-f="style" data-v="minimal" aria-pressed="false">Минимализм</button><button type="button" class="chip" data-f="style" data-v="split" aria-pressed="false">Строгий</button><button type="button" class="chip" data-f="style" data-v="editorial" aria-pressed="false">Журнальный</button><button type="button" class="chip" data-f="style" data-v="bento" aria-pressed="false">Современный</button><button type="button" class="chip" data-f="style" data-v="fullscreen" aria-pressed="false">Яркий</button><button type="button" class="chip" data-f="style" data-v="simple" aria-pressed="false">Простой</button></div>
+      <div class="frow" role="group" aria-label="Ниша"><span class="flabel">Ниша</span><button type="button" class="chip" data-f="niche" data-v="" aria-pressed="true">Все</button><button type="button" class="chip" data-f="niche" data-v="barbershop" aria-pressed="false">Барбершопы</button><button type="button" class="chip" data-f="niche" data-v="cafe" aria-pressed="false">Кафе и кофейни</button><button type="button" class="chip" data-f="niche" data-v="auto" aria-pressed="false">Авто</button><button type="button" class="chip" data-f="niche" data-v="generic" aria-pressed="false">Салоны и услуги</button></div>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"><article class="card" data-style="minimal" data-niche="auto">
+<a class="shot" href="ak-service/" target="_blank" rel="noopener" aria-label="Открыть пример: Минимализм, Автосервис">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="ak-service/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Минимализм</span><span>Автосервис</span></p>
+<p class="desc">Много воздуха, крупный текст, ничего лишнего.</p>
+<a class="open" href="ak-service/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="minimal" data-niche="auto">
+<a class="shot" href="akva/" target="_blank" rel="noopener" aria-label="Открыть пример: Минимализм, Автосервис">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="akva/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Минимализм</span><span>Автосервис</span></p>
+<p class="desc">Много воздуха, крупный текст, ничего лишнего.</p>
+<a class="open" href="akva/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="minimal" data-niche="auto">
+<a class="shot" href="auto-spa/" target="_blank" rel="noopener" aria-label="Открыть пример: Минимализм, Автосервис">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="auto-spa/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Минимализм</span><span>Автосервис</span></p>
+<p class="desc">Много воздуха, крупный текст, ничего лишнего.</p>
+<a class="open" href="auto-spa/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="minimal" data-niche="generic">
+<a class="shot" href="jl-vyezdnoi-shinomontazh/" target="_blank" rel="noopener" aria-label="Открыть пример: Минимализм, Салон / услуги">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="jl-vyezdnoi-shinomontazh/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Минимализм</span><span>Салон / услуги</span></p>
+<p class="desc">Много воздуха, крупный текст, ничего лишнего.</p>
+<a class="open" href="jl-vyezdnoi-shinomontazh/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="minimal" data-niche="generic">
+<a class="shot" href="vulkanizatsiia-24-7/" target="_blank" rel="noopener" aria-label="Открыть пример: Минимализм, Салон / услуги">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="vulkanizatsiia-24-7/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Минимализм</span><span>Салон / услуги</span></p>
+<p class="desc">Много воздуха, крупный текст, ничего лишнего.</p>
+<a class="open" href="vulkanizatsiia-24-7/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="minimal" data-niche="generic">
+<a class="shot" href="vyezdnoi-shinomontazh-bromontazh/" target="_blank" rel="noopener" aria-label="Открыть пример: Минимализм, Салон / услуги">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="vyezdnoi-shinomontazh-bromontazh/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Минимализм</span><span>Салон / услуги</span></p>
+<p class="desc">Много воздуха, крупный текст, ничего лишнего.</p>
+<a class="open" href="vyezdnoi-shinomontazh-bromontazh/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="split" data-niche="auto">
+<a class="shot" href="800carats-car-wash/" target="_blank" rel="noopener" aria-label="Открыть пример: Строгий, Автосервис">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="800carats-car-wash/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Строгий</span><span>Автосервис</span></p>
+<p class="desc">Чёткая сетка, фото и текст рядом, деловой тон.</p>
+<a class="open" href="800carats-car-wash/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="split" data-niche="auto">
+<a class="shot" href="an-detailing/" target="_blank" rel="noopener" aria-label="Открыть пример: Строгий, Автосервис">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="an-detailing/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Строгий</span><span>Автосервис</span></p>
+<p class="desc">Чёткая сетка, фото и текст рядом, деловой тон.</p>
+<a class="open" href="an-detailing/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="split" data-niche="auto">
+<a class="shot" href="ashk/" target="_blank" rel="noopener" aria-label="Открыть пример: Строгий, Автосервис">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="ashk/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Строгий</span><span>Автосервис</span></p>
+<p class="desc">Чёткая сетка, фото и текст рядом, деловой тон.</p>
+<a class="open" href="ashk/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="split" data-niche="barbershop">
+<a class="shot" href="asyl-arman/" target="_blank" rel="noopener" aria-label="Открыть пример: Строгий, Барбершоп">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="asyl-arman/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Строгий</span><span>Барбершоп</span></p>
+<p class="desc">Чёткая сетка, фото и текст рядом, деловой тон.</p>
+<a class="open" href="asyl-arman/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="split" data-niche="barbershop">
+<a class="shot" href="barber-rich/" target="_blank" rel="noopener" aria-label="Открыть пример: Строгий, Барбершоп">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="barber-rich/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Строгий</span><span>Барбершоп</span></p>
+<p class="desc">Чёткая сетка, фото и текст рядом, деловой тон.</p>
+<a class="open" href="barber-rich/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="split" data-niche="barbershop">
+<a class="shot" href="chispa-barbershop/" target="_blank" rel="noopener" aria-label="Открыть пример: Строгий, Барбершоп">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="chispa-barbershop/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Строгий</span><span>Барбершоп</span></p>
+<p class="desc">Чёткая сетка, фото и текст рядом, деловой тон.</p>
+<a class="open" href="chispa-barbershop/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="split" data-niche="generic">
+<a class="shot" href="vernyi-service/" target="_blank" rel="noopener" aria-label="Открыть пример: Строгий, Салон / услуги">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="vernyi-service/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Строгий</span><span>Салон / услуги</span></p>
+<p class="desc">Чёткая сетка, фото и текст рядом, деловой тон.</p>
+<a class="open" href="vernyi-service/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="split" data-niche="generic">
+<a class="shot" href="jl-avtoservis/" target="_blank" rel="noopener" aria-label="Открыть пример: Строгий, Салон / услуги">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="jl-avtoservis/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Строгий</span><span>Салон / услуги</span></p>
+<p class="desc">Чёткая сетка, фото и текст рядом, деловой тон.</p>
+<a class="open" href="jl-avtoservis/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="editorial" data-niche="barbershop">
+<a class="shot" href="barber-king/" target="_blank" rel="noopener" aria-label="Открыть пример: Журнальный, Барбершоп">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="barber-king/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Журнальный</span><span>Барбершоп</span></p>
+<p class="desc">Элегантные шрифты и подача, как в журнале.</p>
+<a class="open" href="barber-king/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="editorial" data-niche="barbershop">
+<a class="shot" href="blade/" target="_blank" rel="noopener" aria-label="Открыть пример: Журнальный, Барбершоп">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="blade/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Журнальный</span><span>Барбершоп</span></p>
+<p class="desc">Элегантные шрифты и подача, как в журнале.</p>
+<a class="open" href="blade/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="editorial" data-niche="barbershop">
+<a class="shot" href="el-clasico/" target="_blank" rel="noopener" aria-label="Открыть пример: Журнальный, Барбершоп">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="el-clasico/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Журнальный</span><span>Барбершоп</span></p>
+<p class="desc">Элегантные шрифты и подача, как в журнале.</p>
+<a class="open" href="el-clasico/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="editorial" data-niche="cafe">
+<a class="shot" href="aiala-coffee/" target="_blank" rel="noopener" aria-label="Открыть пример: Журнальный, Кафе">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="aiala-coffee/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Журнальный</span><span>Кафе</span></p>
+<p class="desc">Элегантные шрифты и подача, как в журнале.</p>
+<a class="open" href="aiala-coffee/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="editorial" data-niche="cafe">
+<a class="shot" href="capito/" target="_blank" rel="noopener" aria-label="Открыть пример: Журнальный, Кафе">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="capito/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Журнальный</span><span>Кафе</span></p>
+<p class="desc">Элегантные шрифты и подача, как в журнале.</p>
+<a class="open" href="capito/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="editorial" data-niche="cafe">
+<a class="shot" href="coffee-moon/" target="_blank" rel="noopener" aria-label="Открыть пример: Журнальный, Кафе">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="coffee-moon/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Журнальный</span><span>Кафе</span></p>
+<p class="desc">Элегантные шрифты и подача, как в журнале.</p>
+<a class="open" href="coffee-moon/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="editorial" data-niche="generic">
+<a class="shot" href="kafe-malika/" target="_blank" rel="noopener" aria-label="Открыть пример: Журнальный, Салон / услуги">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="kafe-malika/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Журнальный</span><span>Салон / услуги</span></p>
+<p class="desc">Элегантные шрифты и подача, как в журнале.</p>
+<a class="open" href="kafe-malika/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="bento" data-niche="auto">
+<a class="shot" href="auto-master-spa/" target="_blank" rel="noopener" aria-label="Открыть пример: Современный, Автосервис">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="auto-master-spa/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Современный</span><span>Автосервис</span></p>
+<p class="desc">Плитки-карточки: всё важное видно сразу.</p>
+<a class="open" href="auto-master-spa/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="bento" data-niche="auto">
+<a class="shot" href="autopapa/" target="_blank" rel="noopener" aria-label="Открыть пример: Современный, Автосервис">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="autopapa/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Современный</span><span>Автосервис</span></p>
+<p class="desc">Плитки-карточки: всё важное видно сразу.</p>
+<a class="open" href="autopapa/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="bento" data-niche="auto">
+<a class="shot" href="avtoservis-888/" target="_blank" rel="noopener" aria-label="Открыть пример: Современный, Автосервис">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="avtoservis-888/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Современный</span><span>Автосервис</span></p>
+<p class="desc">Плитки-карточки: всё важное видно сразу.</p>
+<a class="open" href="avtoservis-888/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="bento" data-niche="cafe">
+<a class="shot" href="arena-coffee/" target="_blank" rel="noopener" aria-label="Открыть пример: Современный, Кафе">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="arena-coffee/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Современный</span><span>Кафе</span></p>
+<p class="desc">Плитки-карточки: всё важное видно сразу.</p>
+<a class="open" href="arena-coffee/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="bento" data-niche="cafe">
+<a class="shot" href="blinetto/" target="_blank" rel="noopener" aria-label="Открыть пример: Современный, Кафе">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="blinetto/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Современный</span><span>Кафе</span></p>
+<p class="desc">Плитки-карточки: всё важное видно сразу.</p>
+<a class="open" href="blinetto/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="bento" data-niche="cafe">
+<a class="shot" href="expresso/" target="_blank" rel="noopener" aria-label="Открыть пример: Современный, Кафе">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="expresso/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Современный</span><span>Кафе</span></p>
+<p class="desc">Плитки-карточки: всё важное видно сразу.</p>
+<a class="open" href="expresso/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="bento" data-niche="generic">
+<a class="shot" href="bro-tok-service/" target="_blank" rel="noopener" aria-label="Открыть пример: Современный, Салон / услуги">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="bro-tok-service/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Современный</span><span>Салон / услуги</span></p>
+<p class="desc">Плитки-карточки: всё важное видно сразу.</p>
+<a class="open" href="bro-tok-service/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="bento" data-niche="generic">
+<a class="shot" href="juma-service/" target="_blank" rel="noopener" aria-label="Открыть пример: Современный, Салон / услуги">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="juma-service/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Современный</span><span>Салон / услуги</span></p>
+<p class="desc">Плитки-карточки: всё важное видно сразу.</p>
+<a class="open" href="juma-service/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="bento" data-niche="generic">
+<a class="shot" href="smart-service/" target="_blank" rel="noopener" aria-label="Открыть пример: Современный, Салон / услуги">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="smart-service/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Современный</span><span>Салон / услуги</span></p>
+<p class="desc">Плитки-карточки: всё важное видно сразу.</p>
+<a class="open" href="smart-service/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="fullscreen" data-niche="auto">
+<a class="shot" href="mega-moika/" target="_blank" rel="noopener" aria-label="Открыть пример: Яркий, Автосервис">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="mega-moika/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Яркий</span><span>Автосервис</span></p>
+<p class="desc">Фото на весь экран и сильное первое впечатление.</p>
+<a class="open" href="mega-moika/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="fullscreen" data-niche="barbershop">
+<a class="shot" href="barber-time-barbershop/" target="_blank" rel="noopener" aria-label="Открыть пример: Яркий, Барбершоп">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="barber-time-barbershop/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Яркий</span><span>Барбершоп</span></p>
+<p class="desc">Фото на весь экран и сильное первое впечатление.</p>
+<a class="open" href="barber-time-barbershop/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="fullscreen" data-niche="barbershop">
+<a class="shot" href="fenix-barbershop/" target="_blank" rel="noopener" aria-label="Открыть пример: Яркий, Барбершоп">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="fenix-barbershop/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Яркий</span><span>Барбершоп</span></p>
+<p class="desc">Фото на весь экран и сильное первое впечатление.</p>
+<a class="open" href="fenix-barbershop/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="fullscreen" data-niche="barbershop">
+<a class="shot" href="talmur/" target="_blank" rel="noopener" aria-label="Открыть пример: Яркий, Барбершоп">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="talmur/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Яркий</span><span>Барбершоп</span></p>
+<p class="desc">Фото на весь экран и сильное первое впечатление.</p>
+<a class="open" href="talmur/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="fullscreen" data-niche="generic">
+<a class="shot" href="aquatoriia-deteiling-shinomontazh-avtomoika/" target="_blank" rel="noopener" aria-label="Открыть пример: Яркий, Салон / услуги">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="aquatoriia-deteiling-shinomontazh-avtomoika/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Яркий</span><span>Салон / услуги</span></p>
+<p class="desc">Фото на весь экран и сильное первое впечатление.</p>
+<a class="open" href="aquatoriia-deteiling-shinomontazh-avtomoika/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="fullscreen" data-niche="generic">
+<a class="shot" href="avtostokla-prodazha-ustanovka-tonirovka-polirovka/" target="_blank" rel="noopener" aria-label="Открыть пример: Яркий, Салон / услуги">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="avtostokla-prodazha-ustanovka-tonirovka-polirovka/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Яркий</span><span>Салон / услуги</span></p>
+<p class="desc">Фото на весь экран и сильное первое впечатление.</p>
+<a class="open" href="avtostokla-prodazha-ustanovka-tonirovka-polirovka/" target="_blank" rel="noopener">Открыть пример →</a></div></article><article class="card" data-style="simple" data-niche="generic">
+<a class="shot" href="ahh-beauty/" target="_blank" rel="noopener" aria-label="Открыть пример: Простой, Салон / услуги">
+<span class="bar" aria-hidden="true"><i></i><i></i><i></i></span>
+<span class="frame"><iframe data-src="ahh-beauty/" title="Превью" tabindex="-1" loading="lazy" scrolling="no"></iframe></span></a>
+<div class="info"><p class="tags"><span class="tag">Простой</span><span>Салон / услуги</span></p>
+<p class="desc">Светлый и лёгкий, быстро открывается.</p>
+<a class="open" href="ahh-beauty/" target="_blank" rel="noopener">Открыть пример →</a></div></article></div>
+    <p class="empty" id="empty">Такого сочетания пока нет — выберите другой стиль или нишу.</p>
+    <section class="cta">
+      <div><h2>Понравился стиль?</h2><p>Сделаю сайт в нём под ваш бизнес: ваши фото, услуги, цены и отзывы с 2ГИС. Стоимость договорная, хостинг могу дать бесплатно.</p></div>
+      
+    </section>
+  </div>
+</main>
+<footer>Примеры сделаны как концепты, чтобы показать варианты дизайна. Это не официальные сайты этих компаний.</footer>
+<script>
+{
+  const grid = document.getElementById("grid"), cards = [...grid.querySelectorAll(".card")];
+  const sel = {style: "", niche: ""};
+  function apply() {
+    let n = 0;
+    for (const c of cards) {
+      const ok = (!sel.style || c.dataset.style === sel.style) && (!sel.niche || c.dataset.niche === sel.niche);
+      c.hidden = !ok; if (ok) n++;
+    }
+    document.getElementById("count").textContent = "Показано примеров: " + n;
+    document.getElementById("empty").style.display = n ? "none" : "block";
+    load();
+  }
+  document.querySelectorAll(".chip").forEach(b => b.addEventListener("click", () => {
+    sel[b.dataset.f] = b.dataset.v;
+    document.querySelectorAll('.chip[data-f="' + b.dataset.f + '"]').forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+    apply();
+  }));
+  const fit = new ResizeObserver(es => { for (const e of es) e.target.style.setProperty("--s", (e.contentRect.width / 1280).toFixed(4)); });
+  const seen = new IntersectionObserver(es => {
+    for (const e of es) if (e.isIntersecting) { const f = e.target.querySelector("iframe"); if (f && !f.src) f.src = f.dataset.src; seen.unobserve(e.target); }
+  }, {rootMargin: "300px"});
+  function load() { for (const c of cards) if (!c.hidden) seen.observe(c.querySelector(".frame")); }
+  cards.forEach(c => fit.observe(c.querySelector(".frame")));
+  apply();
+}
+</script>
+</body>
+</html>
