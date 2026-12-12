@@ -63,6 +63,20 @@ footer{padding-bottom:2rem}
 }
 @media(min-width:980px){.grid{grid-template-columns:repeat(3,1fr)}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+.rv{max-width:1100px;margin:0 auto;padding:56px 20px}
+.rv-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:20px}
+.rv-head h2{font-size:clamp(26px,4vw,36px)}
+.rv-score{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;color:var(--muted)}
+.rv-score b{font-size:32px;color:var(--text)}
+.rv-stars{color:#f5b301;letter-spacing:.1em}
+.rv-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:14px}
+.rv-card{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.rv-q{position:absolute;top:4px;right:16px;font:700 56px/1 Georgia,serif;color:var(--a);opacity:.3}
+.rv-card blockquote{margin:0;line-height:1.55}
+.rv-by{margin:0;font-size:14px;color:var(--muted)}.rv-by b{color:var(--text)}
+.rv-more{display:inline-flex;align-items:center;gap:8px;margin-top:18px;padding:12px 20px;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--text);font-weight:600}
+.rv-more svg{width:1em;height:1em}
+.rv-note{margin-top:10px;font-size:13px;color:var(--muted)}
 </style>
 </head>
 <body>
@@ -114,6 +128,12 @@ footer{padding-bottom:2rem}
 </div>
 </section>
 
+<section id="reviews" class="rv" data-reveal aria-labelledby="rv-h">
+<div class="rv-head"><h2 id="rv-h">Отзывы клиентов</h2>
+<p class="rv-score"><span class="rv-stars" aria-hidden="true">★★★★★</span><b>4,7</b><span>на 2ГИС · 860 оценок</span></p></div>
+<ul class="rv-list"><li class="rv-card"><span class="rv-q" aria-hidden="true">“</span><blockquote>Была впервые в этом салоне, очень понравилась клиентоориентированность.</blockquote><p class="rv-by"><b>Ki S.</b> · 7 ноября 2026</p></li></ul><a class="btn rv-more" href="https://2gis.kz/astana/firm/70000001047606763/tab/reviews" target="_blank" rel="noopener">Все отзывы на 2ГИС<svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 11h11.2l-4.6-4.6L13 5l7 7-7 7-1.4-1.4 4.6-4.6H5z"/></svg></a>
+<p class="rv-note">Реальные отзывы клиентов с 2ГИС.</p>
+</section>
 <section id="contacts">
 <div class="wrap">
 <h2>Контакты</h2>
